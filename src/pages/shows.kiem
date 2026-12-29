@@ -1,8 +1,8 @@
-<Hall title="Agenda">
+<Hall title="Shows">
   <section class="frame inner">
-    <p class="label">6 februari · 18.00 – 23.00</p>
-    <h1>Agenda</h1>
-    <p class="lead">Twee installaties, één wandeling. Beide werken zijn de hele avond te zien.</p>
+    <p class="label">6 February · 18:00–23:00</p>
+    <h1>Shows</h1>
+    <p class="lead">Two installations, one walk. Both are on display all evening.</p>
     <div class="listing">
       <article data-each="event of shows">
         <a data-bind-href="event.url">

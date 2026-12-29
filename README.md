@@ -1,6 +1,6 @@
 # Lichtlijn
 
-A Dutch-language [Kiem](https://kiem.build/) starter for a fictional one-night light festival in Ghent. Six pages are rendered at build time. Node handles a personalised greeting and a JSON endpoint. Only the group counter on the home page needs browser JavaScript.
+An English-language [Kiem](https://kiem.build/) starter for a fictional one-night light festival in Ghent. Six pages are rendered at build time. Node handles a personalised greeting and a JSON endpoint. Only the group counter on the home page needs browser JavaScript.
 
 ![Lichtlijn home page with an illustrated Ghent skyline and a glowing moon](preview.webp)
 
@@ -15,7 +15,7 @@ npm ci
 npm run dev
 ```
 
-Open the URL printed by Kiem. Try **Extra plek** on the home page, follow the two stops in **Agenda**, then enter a nickname on **Live**. The nickname is part of the URL. The group count resets on reload. Neither feature creates a booking.
+Open the URL printed by Kiem. Try **Add a walker** on the home page, explore both stops under **Shows**, then enter a nickname on **Live**. The nickname is part of the URL. The group count resets on reload. Neither feature creates a booking.
 
 ## Import through the CLI
 
@@ -26,14 +26,14 @@ The clone instructions above use the checked-in lockfile. With a version of `cre
 | Route | What to edit |
 | --- | --- |
 | `/` | `src/pages/index.kiem` contains the festival details, local counter and CSS scroll animation. |
-| `/agenda/` | `src/pages/agenda.page.ts` loads the programme from `src/shows.ts`. |
-| `/agenda/kouter/` and `/agenda/reep/` | `src/pages/agenda/[slug].page.ts` generates a page per show. Update the next-stop links in the show data when changing the route. |
-| `/bezoek/` | Write visitor information in `src/content/bezoek.md`. A static loader renders it inside the shared layout. |
-| `/live/?naam=Noor` | `src/pages/live.page.ts` reads the request. The template escapes the name. |
+| `/shows/` | `src/pages/shows.page.ts` loads the programme from `src/shows.ts`. |
+| `/shows/kouter/` and `/shows/reep/` | `src/pages/shows/[slug].page.ts` generates a page per show. Update the next-stop links in the show data when changing the route. |
+| `/visit/` | Write visitor information in `src/content/visit.md`. A static loader renders it inside the shared layout. |
+| `/live/?name=Noor` | `src/pages/live.page.ts` reads the request. The template escapes the name. |
 | `/api/shows` | `src/pages/api/shows.ts` returns the programme as JSON. |
 | `/404` | `src/pages/404.kiem` supplies the custom missing-page response. |
 
-Edit the navigation in `src/layouts/Hall.kiem`, the colour palette and responsive CSS in `src/styles/tailwind.css`, and the two original illustrations in `public/`. Replace the sample origin `https://lichtlijn.example` and review the `/agenda%202025` redirect in `kiem.config.json` before publishing.
+Edit the navigation in `src/layouts/Hall.kiem`, the colour palette and responsive CSS in `src/styles/tailwind.css`, and the two original illustrations in `public/`. Replace the sample origin `https://lichtlijn.example` and review the `/shows%202025` redirect in `kiem.config.json` before publishing.
 
 ## Check and build
 

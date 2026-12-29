@@ -8,8 +8,8 @@
   "site": "https://lichtlijn.example",
   "redirects": [
     {
-      "from": "/agenda 2025",
-      "to": "/agenda/",
+      "from": "/shows 2025",
+      "to": "/shows/",
       "status": 301
     }
   ]

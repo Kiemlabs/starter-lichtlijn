@@ -7,6 +7,6 @@ export function paths() {
 
 export function load({ params }: LoadContext) {
   const event = shows.find(show => show.slug === params.slug)
-  if (!event) throw new Error('Onbekende installatie ' + params.slug)
+  if (!event) throw new Error('Unknown installation ' + params.slug)
   return { event }
 }

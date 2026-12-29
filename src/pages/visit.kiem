@@ -1,8 +1,8 @@
-<Hall title="Bezoek">
+<Hall title="Visit">
   <article class="frame inner split">
     <div>
-      <p class="label">Van Kouter tot Reep</p>
-      <h1>Bezoek</h1>
+      <p class="label">From Kouter to Reep</p>
+      <h1>Visit</h1>
       <div class="prose" data-markdown="body"></div>
     </div>
     <div class="poster" aria-hidden="true"></div>

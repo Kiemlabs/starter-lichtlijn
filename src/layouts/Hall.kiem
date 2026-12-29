@@ -1,27 +1,27 @@
 <!doctype html>
-<html lang="nl">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#100e1b">
-    <meta name="description" content="Lichtlijn is een fictieve lichtwandeling in Gent. Ontdek twee installaties tussen de Kouter en de Reep.">
-    <link rel="icon" href="/ster.svg" type="image/svg+xml">
+    <meta name="description" content="Lichtlijn is a fictional light festival in Ghent. Walk from Kouter to Reep to see two light installations in one evening.">
+    <link rel="icon" href="/star.svg" type="image/svg+xml">
     <title>{{ props.title }} · Lichtlijn</title>
   </head>
   <body>
-    <a class="skip" href="#main">Naar inhoud</a>
+    <a class="skip" href="#main">Skip to content</a>
     <header class="frame flex items-center justify-between">
-      <a class="wordmark" href="/"><img src="/ster.svg" width="36" height="36" alt="">Lichtlijn</a>
-      <nav class="flex items-center" aria-label="Hoofdnavigatie">
-        <a href="/agenda/">Agenda</a>
-        <a href="/bezoek/">Bezoek</a>
+      <a class="wordmark" href="/"><img src="/star.svg" width="36" height="36" alt="">Lichtlijn</a>
+      <nav class="flex items-center" aria-label="Main navigation">
+        <a href="/shows/">Shows</a>
+        <a href="/visit/">Visit</a>
         <a href="/live/" class="live-link">Live</a>
       </nav>
     </header>
     <main id="main"><slot /></main>
     <footer class="frame flex flex-wrap items-center justify-between gap-4">
-      <span>Lichtlijn Gent · fictief festival</span>
-      <a href="/">Terug naar de start</a>
+      <span>Lichtlijn Ghent · A fictional festival</span>
+      <a href="/">Back to the start</a>
     </footer>
   </body>
 </html>
