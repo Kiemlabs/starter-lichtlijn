@@ -1,0 +1,16 @@
+{
+  "tailwind": true,
+  "markdown": true,
+  "experimental": {
+    "motion": true
+  },
+  "node": true,
+  "site": "https://lichtlijn.example",
+  "redirects": [
+    {
+      "from": "/agenda 2025",
+      "to": "/agenda/",
+      "status": 301
+    }
+  ]
+}

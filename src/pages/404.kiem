@@ -1,0 +1,11 @@
+<Hall title="Niet gevonden">
+  <section class="frame inner split">
+    <div>
+      <p class="label">404 / Buiten de route</p>
+      <h1>Niet gevonden</h1>
+      <p class="lead">Dit pad loopt dood. Volg het licht terug naar de Kouter.</p>
+      <a class="action" href="/">Naar de start</a>
+    </div>
+    <div class="poster" aria-hidden="true"></div>
+  </section>
+</Hall>

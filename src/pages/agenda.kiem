@@ -1,0 +1,20 @@
+<Hall title="Agenda">
+  <section class="frame inner">
+    <p class="label">6 februari · 18.00 – 23.00</p>
+    <h1>Agenda</h1>
+    <p class="lead">Twee installaties, één wandeling. Beide werken zijn de hele avond te zien.</p>
+    <div class="listing">
+      <article data-each="event of shows">
+        <a data-bind-href="event.url">
+          <span class="stop">{{ event.number }}</span>
+          <div>
+            <p class="label">{{ event.place }}</p>
+            <h2>{{ event.name }}</h2>
+            <p>{{ event.summary }}</p>
+          </div>
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
+      </article>
+    </div>
+  </section>
+</Hall>

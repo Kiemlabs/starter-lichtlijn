@@ -1,0 +1,18 @@
+<Hall title="Welkom">
+  <section class="frame inner split">
+    <div>
+      <p class="label">Live · Jouw lichtkrant</p>
+      <h1>Welkom, {{ name }}</h1>
+      <p class="lead">Zet je naam op de lichtkrant. De begroeting volgt de naam in de adresbalk.</p>
+      <form method="get" action="/live/">
+        <label for="naam">Voornaam of bijnaam</label>
+        <div class="flex flex-wrap gap-3">
+          <input id="naam" name="naam" maxlength="60" placeholder="Bijvoorbeeld Noor" required>
+          <button type="submit" class="action">Toon mijn naam</button>
+        </div>
+      </form>
+      <a href="/agenda/" class="text-link">Naar de agenda</a>
+    </div>
+    <div class="poster" aria-hidden="true"></div>
+  </section>
+</Hall>

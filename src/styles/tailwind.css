@@ -1,0 +1,132 @@
+@theme {
+  --color-night: #100e1b;
+  --color-lime-glow: #d9ff53;
+  --color-paper: #f7f4ff;
+  --color-mist: #c3bdd5;
+  --color-rule: #3a354c;
+}
+
+:root {
+  color-scheme: dark;
+  background: var(--color-night);
+  color: var(--color-paper);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+}
+::selection { color: var(--color-night); background: var(--color-lime-glow) }
+:focus-visible { outline: 3px solid #c2aaff; outline-offset: 5px }
+body { display: flex; flex-direction: column; min-height: 100svh; overflow-x: clip }
+main { flex: 1; overflow: clip }
+.frame { width: min(87%, 1280px); margin-inline: auto }
+.skip { position: absolute; z-index: 3; left: 3%; top: -5rem; padding: 1rem; background: var(--color-night) }
+.skip:focus { top: 0 }
+header { position: relative; z-index: 1; min-height: 5.3rem; border-bottom: 1px solid var(--color-rule) }
+.wordmark { display: flex; align-items: center; gap: .45rem; font-size: 1.52rem; letter-spacing: -.065em; font-weight: 750 }
+nav { gap: clamp(1.2rem, 3.8vw, 3.8rem); font-size: .96rem; font-weight: 600 }
+.live-link { display: flex; align-items: center; gap: .48rem }
+.live-link::before { content: ""; height: .45rem; width: .45rem; background: var(--color-lime-glow); border-radius: 50%; box-shadow: 0 0 12px #d9ff5370 }
+a:hover, .text-link:hover { color: var(--color-lime-glow) }
+h1, h2, dd, output { font-weight: 700; line-height: .99; letter-spacing: -.065em; text-wrap: balance }
+h1 { font-size: clamp(3.2rem, 7.7vw, 7rem); overflow-wrap: anywhere }
+h2 { font-size: clamp(2.2rem, 4.1vw, 3.7rem) }
+p, label { max-width: 53ch; color: var(--color-mist) }
+.label, dt, .stop, label {
+  font: 600 .77rem/1.35 "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  letter-spacing: .095em;
+  text-transform: uppercase;
+  color: var(--color-lime-glow);
+}
+.label { margin-bottom: 1.2rem }
+.lead { font-size: clamp(1.12rem, 1.66vw, 1.5rem); line-height: 1.42; letter-spacing: -.018em; margin: 1.55rem 0 }
+button { cursor: pointer }
+.action {
+  display: inline-flex; gap: 1.4rem; align-items: center; justify-content: center;
+  font-weight: 650; letter-spacing: -.025em; line-height: 1;
+  background: var(--color-lime-glow); color: var(--color-night); padding: 1rem 1.4rem; border-radius: 5rem;
+}
+.action:hover { background: var(--color-paper); color: var(--color-night) }
+.action span { font-size: 1.28rem }
+.text-link, .prose a { display: inline-block; font-weight: 600; text-decoration: underline; text-underline-offset: .26em }
+.prose a { color: var(--color-lime-glow) }
+
+/* Keep the illustration clear of the headline as the two columns meet. */
+.hero { position: relative; isolation: isolate; display: flex; align-items: center; min-height: clamp(32rem, 45vw, 42rem) }
+.intro { padding: 4rem 0 4.5rem; max-width: 51% }
+.intro h1 { margin-left: -.05em; font-size: min(12.4vw, 10.9rem); letter-spacing: -.064em; line-height: .96 }
+.intro .lead { max-width: 31ch; margin: 1.75rem 0 2.1rem; color: #e6e2f1 }
+.sky {
+  position: absolute; z-index: -1;
+  width: 67%; aspect-ratio: 85/69; right: -7.5%;
+  background: url("/nacht.svg") center/contain no-repeat;
+  mask-image: linear-gradient(90deg, transparent, black 27%, black 91%, transparent),
+              linear-gradient(transparent, black 12%, black 81%, transparent);
+  mask-composite: intersect;
+}
+.facts, .listing article, footer { border-top: 1px solid var(--color-rule) }
+.facts { display: grid; grid-template-columns: 1.2fr 1.15fr 1fr .65fr; padding: 2rem 0 2.25rem; border-bottom: 1px solid var(--color-rule) }
+dd { font-size: clamp(1.25rem, 2.2vw, 2.1rem); margin-top: .6rem; letter-spacing: -.045em }
+.company, .split { display: grid; grid-template-columns: 1.3fr 1fr; gap: 8%; align-items: center }
+.company { padding: 6rem 0 }
+.company p:not(.label), .listing p:not(.label) { margin-top: 1rem }
+.company .text-link, .split .text-link:not(:first-child) { margin-top: 1.35rem }
+.counter { padding-left: 12%; border-left: 1px solid var(--color-rule) }
+.counter .text-link { margin: 0; font-size: .93rem }
+output { display: block; font-size: 5rem; margin: .4rem 0 1.35rem }
+.inner { padding-block: clamp(3.3rem, 6vw, 6rem) }
+.listing { margin-top: 4rem }
+.listing a { display: grid; align-items: start; grid-template-columns: .14fr 1fr auto; gap: 1rem; padding: 2.6rem 0 }
+.listing .label { margin-bottom: .7rem }
+.stop { color: var(--color-paper); font-size: 1.1rem }
+.arrow {
+  display: inline-block; width: .72em; height: .72em; color: currentColor;
+  background: linear-gradient(135deg, transparent 44%, currentColor 45% 55%, transparent 56%);
+  position: relative;
+}
+.arrow::after { content: ""; position: absolute; inset: 0; border-top: 2px solid; border-right: 2px solid }
+.listing .arrow { color: var(--color-lime-glow); font-size: 2rem }
+.split > div { min-width: 0 }
+.split .text-link + .label { margin-top: 3.25rem }
+.split p + .action { margin-top: 2rem }
+.poster {
+  width: 100%; aspect-ratio: 4/5; border-radius: 50% 50% 1rem 1rem / 40% 40% 1rem 1rem;
+  background: #261752 url("/nacht.svg") 64% center/cover no-repeat;
+}
+#kouter { background-position: 45% 32%; background-size: 230% }
+#reep { background-position: 68% 80%; background-size: 205%; filter: hue-rotate(55deg) }
+.prose h2 { margin: 2.4rem 0 .7rem; font-size: 1.7rem; letter-spacing: -.04em }
+.prose p + p { margin-top: 1.35rem }
+form { margin: 2.4rem 0 .6rem }
+form label { display: block; margin-bottom: .7rem }
+input { flex: 1; min-width: min(13rem, 100%); background: #211d32; border: 1px solid #8e84ac; border-radius: .6rem; padding: .8rem 1rem }
+footer { padding: 1.7rem 0; color: var(--color-mist); font-size: .88rem }
+
+@media (width <= 850px) {
+  .frame { width: 89% }
+  .hero { min-height: 26rem }
+  .intro .lead { max-width: 26ch }
+  .company, .split { gap: 2rem }
+  .split { grid-template-columns: 1.3fr 1fr }
+  .counter { padding-left: 1.5rem }
+}
+@media (width <= 700px) {
+  header { min-height: 4.4rem }
+  .wordmark { font-size: 1.2rem; gap: .2rem }
+  .wordmark img { width: 1.65rem; height: 1.65rem }
+  nav { gap: clamp(.65rem, 3.5vw, 1.2rem); font-size: .83rem }
+  .live-link { gap: .32rem }
+  .hero { display: block; padding-block: 0 min(79vw, 28rem) }
+  .intro { padding: 3rem 0 0; max-width: none }
+  .intro h1 { font-size: min(23vw, 7rem) }
+  .intro .lead { margin: 1.2rem 0 1.55rem; max-width: 34ch }
+  .sky { bottom: -3vw; right: -9%; width: min(128%, 37rem) }
+  .facts { grid-template-columns: 1.2fr 1fr; gap: 1.45rem .8rem; padding: 1.7rem 0 }
+  .company, .split { grid-template-columns: 100% }
+  .company { padding: 3.5rem 0 }
+  .counter { border-left: 0; padding: 0 }
+  .poster { aspect-ratio: 1.2; border-radius: 1rem }
+  .listing a { grid-template-columns: auto 1fr; padding: 2rem 0 }
+  .listing .arrow { display: none }
+  .listing h2 { font-size: clamp(1.85rem, 8vw, 2.5rem) }
+  footer { font-size: .8rem }
+}

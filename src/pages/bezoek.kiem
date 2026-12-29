@@ -1,0 +1,10 @@
+<Hall title="Bezoek">
+  <article class="frame inner split">
+    <div>
+      <p class="label">Van Kouter tot Reep</p>
+      <h1>Bezoek</h1>
+      <div class="prose" data-markdown="body"></div>
+    </div>
+    <div class="poster" aria-hidden="true"></div>
+  </article>
+</Hall>
